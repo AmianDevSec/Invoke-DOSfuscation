@@ -1,3 +1,12 @@
+```powershell
+PS C:\htb> git clone https://github.com/danielbohannon/Invoke-DOSfuscation.git
+PS C:\htb> cd Invoke-DOSfuscation
+PS C:\htb> Import-Module .\Invoke-DOSfuscation.psd1
+PS C:\htb> Invoke-DOSfuscation
+Invoke-DOSfuscation> help
+```
+
+===============
 Invoke-DOSfuscation v1.0
 ===============
 
