@@ -4,6 +4,17 @@ PS C:\htb> cd Invoke-DOSfuscation
 PS C:\htb> Import-Module .\Invoke-DOSfuscation.psd1
 PS C:\htb> Invoke-DOSfuscation
 Invoke-DOSfuscation> help
+
+Invoke-DOSfuscation> SET COMMAND type C:\Users\htb-student\Desktop\flag.txt
+Invoke-DOSfuscation> encoding
+Invoke-DOSfuscation\Encoding> 1
+
+# ====== USAGE ========
+
+Invoke-DOSfuscation> SET COMMAND type C:\Users\htb-student\Desktop\flag.txt
+Invoke-DOSfuscation> encoding
+Invoke-DOSfuscation\Encoding> 1
+
 ```
 
 ===============
